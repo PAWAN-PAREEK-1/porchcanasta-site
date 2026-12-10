@@ -1,0 +1,39 @@
+# Porch Canasta: Hand and Foot
+
+> Hand and Foot Canasta offline vs computer partner. Big cards, learn in 7 lessons
+
+## Get the app
+
+- [Porch Canasta: Hand and Foot on Google Play](https://play.google.com/store/apps/details?id=com.techbizzy.porchcanasta): free download for Android phones and tablets
+- Developer: Techbizzy, a solo indie studio (support@techbizzy.com). About: https://porchcanasta-site.vercel.app/about
+
+## Main pages
+
+- [Home](https://porchcanasta-site.vercel.app/): Hand and Foot Canasta offline vs computer partner. Big cards, learn in 7 lessons
+- [Hand and Foot Card Game Rules: How to Play and Score](https://porchcanasta-site.vercel.app/hand-and-foot-rules): Easy Hand and Foot canasta rules: the deal, opening melds by round, clean and dirty books, picking up the pile, going out, card values and scoring.
+
+## More from Techbizzy
+
+- [Parcel Post: Block Jam Puzzle](https://parcelpost-site.vercel.app/): Color block slide puzzle, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.parcelpost)
+- [Sprinkle Garden: Pixel Puzzle](https://sprinklegarden-site.vercel.app/): Pixel art color puzzle, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.sprinklegarden)
+- [Tile Getaway: Triple Tile Game](https://tilegetaway-site.vercel.app/): Triple tile match puzzle, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.tilegetaway)
+- [Kindred Words: Word Solitaire](https://kindredwords-site.vercel.app/): Word association solitaire, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.kindredwords)
+- [Spades Backyard: Card Game](https://spadesbackyard-site.vercel.app/): Classic Spades card game, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.spadesbackyard)
+- [Farkle Inn: Zilch Dice Game](https://farkleinn-site.vercel.app/): Farkle dice game, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.farkleinn)
+- [Planefold: Arrow Puzzle Escape](https://planefold-site.vercel.app/): Arrow escape puzzle, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.planefold)
+- [Starsetter: Star Battle Queens](https://starsetter-site.vercel.app/): Star Battle logic puzzle, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.starsetter)
+- [Kitty Mixer: Cat Water Sort](https://kittymixer-site.vercel.app/): Color mixing sort puzzle, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.kittymixer)
+- [Skat Lounge: Play Skat Offline](https://skatlounge-site.vercel.app/): Skat card game (German), free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.skatlounge)
+- [MotorKin: Car Maintenance Log](https://motorkin-site.vercel.app/): Car maintenance log, free on Google Play (https://play.google.com/store/apps/details?id=com.techbizzy.motorkin)
+
+## Questions and answers
+
+- Is Porch Canasta free? Yes. Porch Canasta is free to download and play. Optional one-time purchases are available, with no subscriptions.
+- Does Porch Canasta work offline? Yes. Porch Canasta plays fully offline, with no account and no Wi-Fi needed.
+- Is Porch Canasta on iPhone? Porch Canasta is made for Android phones and tablets and comes from Google Play.
+- Who makes Porch Canasta? Porch Canasta is made by Techbizzy, a small independent studio making calm, fair card games.
+
+## Optional
+
+- [Privacy policy](https://porchcanasta-site.vercel.app/privacy)
+- [Terms](https://porchcanasta-site.vercel.app/terms)
